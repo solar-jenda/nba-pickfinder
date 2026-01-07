@@ -1,0 +1,279 @@
+game_id,commence_time,in_play,bookmaker,last_update,home_team,away_team,market,label,description,price,point
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Derrick White,-106,25.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Derrick White,-125,25.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Payton Pritchard,-110,22.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Payton Pritchard,-120,22.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Jaylen Brown,-112,36.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Jaylen Brown,-118,36.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Peyton Watson,-108,16.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Peyton Watson,-122,16.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Jamal Murray,-108,35.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Jamal Murray,-122,35.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Anfernee Simons,-122,15.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Anfernee Simons,-108,15.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Aaron Gordon,-102,17.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Aaron Gordon,-130,17.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Bruce Brown,-112,7.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Bruce Brown,-118,7.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Christian Braun,-112,11.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Christian Braun,-118,11.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Jamal Murray,-113,36.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Jamal Murray,-116,36.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Jaylen Brown,-111,36.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Jaylen Brown,-118,36.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Derrick White,-105,25.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Derrick White,-126,25.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Payton Pritchard,-108,22.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Payton Pritchard,-121,22.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Anfernee Simons,-108,16.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Anfernee Simons,-122,16.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Christian Braun,-131,11.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Christian Braun,100,11.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Over,Bruce Brown,-121,7.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_points_assists,Under,Bruce Brown,-109,7.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Kon Knueppel,-118,21.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Kon Knueppel,-112,21.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Collin Sexton,-104,15.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Collin Sexton,-128,15.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Scottie Barnes,-108,25.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Scottie Barnes,-122,25.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Immanuel Quickley,-114,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Immanuel Quickley,-114,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Brandon Ingram,-112,26.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Brandon Ingram,-118,26.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,R.J. Barrett,-104,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,R.J. Barrett,-128,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Jamal Shead,-130,11.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Jamal Shead,-102,11.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Miles Bridges,-125,21.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Miles Bridges,-106,21.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,LaMelo Ball,-112,25.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,LaMelo Ball,-118,25.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Brandon Miller,-110,23.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Brandon Miller,-118,23.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Brandon Ingram,-113,26.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Brandon Ingram,-116,26.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,LaMelo Ball,-116,25.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,LaMelo Ball,-113,25.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Scottie Barnes,-106,25.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Scottie Barnes,-124,25.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Brandon Miller,-112,23.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Brandon Miller,-118,23.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Immanuel Quickley,-112,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Immanuel Quickley,-117,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,R.J. Barrett,-108,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,R.J. Barrett,-121,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Miles Bridges,-104,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Miles Bridges,-126,22.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Kon Knueppel,-114,21.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Kon Knueppel,-115,21.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Collin Sexton,-109,15.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Collin Sexton,-120,15.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Over,Jamal Shead,-119,11.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_points_assists,Under,Jamal Shead,-111,11.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Nikola Vucevic,-108,23.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Nikola Vucevic,-122,23.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Kevin Huerter,-130,14.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Kevin Huerter,-102,14.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Cade Cunningham,-125,37.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Cade Cunningham,-106,37.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Paul Reed Jr,-114,13.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Paul Reed Jr,-118,13.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Matas Buzelis,-112,18.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Matas Buzelis,-118,18.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Ausar Thompson,-110,14.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Ausar Thompson,-120,14.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Tre Jones,100,18.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Tre Jones,-132,18.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Cade Cunningham,-123,37.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Cade Cunningham,-107,37.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Nikola Vucevic,-110,23.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Nikola Vucevic,-119,23.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Tre Jones,-107,18.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Tre Jones,-123,18.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Over,Kevin Huerter,-102,15.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_points_assists,Under,Kevin Huerter,-129,15.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,Bilal Coulibaly,-114,13.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,Bilal Coulibaly,-114,13.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,Alex Sarr,-106,20.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,Alex Sarr,-125,20.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,Tre Johnson,-114,16.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,Tre Johnson,-114,16.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,VJ Edgecombe,-106,21.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,VJ Edgecombe,-125,21.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,Quentin Grimes,-112,16.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,Quentin Grimes,-118,16.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,C.J. McCollum,-102,23.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,C.J. McCollum,-130,23.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,Carlton Carrington,-122,13.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,Carlton Carrington,-108,13.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,Tyrese Maxey,-106,36.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,Tyrese Maxey,-125,36.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,Joel Embiid,-110,29.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,Joel Embiid,-120,29.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Over,Paul George,-118,18.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_points_assists,Under,Paul George,-112,18.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Over,Danny Wolf,-102,9.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Under,Danny Wolf,-130,9.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Over,Cam Thomas,-112,19.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Under,Cam Thomas,-118,19.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Over,Anthony Black,-114,22.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Under,Anthony Black,-114,22.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Over,Terance Mann,-112,9.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Under,Terance Mann,-118,9.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Over,Egor Demin,-132,14.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Under,Egor Demin,100,14.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Over,Paolo Banchero,-118,28.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Under,Paolo Banchero,-112,28.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Over,Desmond Bane,-118,24.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Under,Desmond Bane,-112,24.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Over,Nicolas Claxton,-112,17.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Under,Nicolas Claxton,-118,17.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Over,Michael Porter Jr,-125,27.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_points_assists,Under,Michael Porter Jr,-106,27.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Jalen Brunson,-128,35.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Jalen Brunson,-104,35.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,OG Anunoby,-112,17.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,OG Anunoby,-118,17.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Kawhi Leonard,-125,32.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Kawhi Leonard,-106,32.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Mikal Bridges,-128,18.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Mikal Bridges,-104,18.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Kris Dunn,-132,11.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Kris Dunn,100,11.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,James Harden,-110,32.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,James Harden,-120,32.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Karl-Anthony Towns,-102,23.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Karl-Anthony Towns,-130,23.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Miles McBride,-122,12.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Miles McBride,-108,12.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Ivica Zubac,-112,15.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Ivica Zubac,-118,15.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Jalen Brunson,-107,35.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Jalen Brunson,-123,35.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Kawhi Leonard,-123,33.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Kawhi Leonard,-107,33.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,James Harden,-115,31.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,James Harden,-114,31.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Karl-Anthony Towns,-112,22.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Karl-Anthony Towns,-118,22.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Mikal Bridges,-122,18.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Mikal Bridges,-108,18.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,OG Anunoby,-128,16.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,OG Anunoby,-103,16.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Ivica Zubac,-104,16.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Ivica Zubac,-127,16.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Kris Dunn,-116,12.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Kris Dunn,-113,12.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Over,Miles McBride,-114,12.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_points_assists,Under,Miles McBride,-116,12.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Over,Jaren Jackson Jr,-114,23.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Under,Jaren Jackson Jr,-114,23.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Over,Dillon Brooks,-118,21.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Under,Dillon Brooks,-112,21.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Over,Ja Morant,-122,25.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Under,Ja Morant,-108,25.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Over,Devin Booker,-128,31.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Under,Devin Booker,-104,31.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Over,Grayson Allen,-120,14.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Under,Grayson Allen,-110,14.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Over,Collin Gillespie,-128,17.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_points_assists,Under,Collin Gillespie,-104,17.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Jalen Williams,-114,24.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Jalen Williams,-114,24.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Jusuf Nurkic,-102,14.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Jusuf Nurkic,-130,14.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Shai Gilgeous-Alexander,-114,37.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Shai Gilgeous-Alexander,-114,37.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Ajay Mitchell,-130,15.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Ajay Mitchell,-102,15.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Keyonte George,-108,28.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Keyonte George,-122,28.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Shai Gilgeous-Alexander,-114,37.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Shai Gilgeous-Alexander,-115,37.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Keyonte George,-124,27.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Keyonte George,-106,27.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Jalen Williams,-128,23.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Jalen Williams,-103,23.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Ajay Mitchell,-117,16.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Ajay Mitchell,-113,16.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Over,Jusuf Nurkic,100,14.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_points_assists,Under,Jusuf Nurkic,-131,14.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Over,LeBron James,-114,28.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Under,LeBron James,-114,28.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Over,Marcus Smart,-114,13.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Under,Marcus Smart,-114,13.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Over,Luka Doncic,-112,45.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Under,Luka Doncic,-118,45.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Over,Jake LaRavia,-118,14.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Under,Jake LaRavia,-112,14.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Over,Victor Wembanyama,-114,23.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Under,Victor Wembanyama,-114,23.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Over,Stephon Castle,-108,25.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Under,Stephon Castle,-122,25.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Over,De'Aaron Fox,-118,25.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Under,De'Aaron Fox,-112,25.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Over,Dylan Harper,-125,13.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_points_assists,Under,Dylan Harper,-106,13.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Brandin Podziemski,-104,13.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Brandin Podziemski,-128,13.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Kevin Porter Jr.,-110,25.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Kevin Porter Jr.,-120,25.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Stephen Curry,-114,32.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Stephen Curry,-114,32.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,De'Anthony Melton,-132,10.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,De'Anthony Melton,100,10.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Ryan Rollins,-114,20.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Ryan Rollins,-114,20.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Giannis Antetokounmpo,-120,34.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Giannis Antetokounmpo,-110,34.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Draymond Green,100,13.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Draymond Green,-132,13.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Jimmy Butler,-106,24.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Jimmy Butler,-125,24.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Giannis Antetokounmpo,-108,35.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Giannis Antetokounmpo,-122,35.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Stephen Curry,-107,33.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Stephen Curry,-123,33.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Kevin Porter Jr.,-109,25.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Kevin Porter Jr.,-121,25.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Jimmy Butler,-108,24.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Jimmy Butler,-122,24.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Ryan Rollins,-123,20.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Ryan Rollins,-107,20.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Brandin Podziemski,-109,13.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Brandin Podziemski,-120,13.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,Draymond Green,-101,13.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,Draymond Green,-130,13.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Over,De'Anthony Melton,-107,11.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_points_assists,Under,De'Anthony Melton,-123,11.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Toumani Camara,-122,15.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Toumani Camara,-108,15.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Kevin Durant,-106,33.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Kevin Durant,-125,33.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Jabari Smith Jr,-110,17.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Jabari Smith Jr,-120,17.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Amen Thompson,-130,23.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Amen Thompson,-102,23.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Reed Sheppard,-130,15.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Reed Sheppard,-102,15.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Deni Avdija,-102,35.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Deni Avdija,-130,35.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Shaedon Sharpe,-128,24.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Shaedon Sharpe,-104,24.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Deni Avdija,-107,35.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Deni Avdija,-123,35.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Kevin Durant,-111,33.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Kevin Durant,-119,33.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Shaedon Sharpe,-109,25.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Shaedon Sharpe,-120,25.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Amen Thompson,-108,24.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Amen Thompson,-122,24.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Jabari Smith Jr,-108,17.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Jabari Smith Jr,-122,17.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Toumani Camara,-112,16.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Toumani Camara,-117,16.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Reed Sheppard,-104,16.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Reed Sheppard,-127,16.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Over,Donovan Clingan,-124,13.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_points_assists,Under,Donovan Clingan,-106,13.5

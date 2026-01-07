@@ -1,0 +1,563 @@
+game_id,commence_time,in_play,bookmaker,last_update,home_team,away_team,market,label,description,price,point
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Christian Braun,-114,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Christian Braun,-114,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Tim Hardaway Jr,116,2.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Tim Hardaway Jr,-154,2.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,DaRon Holmes II,100,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,DaRon Holmes II,-132,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Peyton Watson,-125,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Peyton Watson,-106,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Neemias Queta,-114,7.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Neemias Queta,-114,7.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Payton Pritchard,102,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Payton Pritchard,-136,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Jamal Murray,-138,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Jamal Murray,104,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Jaylen Brown,108,6.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Jaylen Brown,-144,6.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Aaron Gordon,-162,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Aaron Gordon,122,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Anfernee Simons,-114,2.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Anfernee Simons,-114,2.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Bruce Brown,104,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Bruce Brown,-138,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Derrick White,-158,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Derrick White,118,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Sam Hauser,110,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Sam Hauser,-146,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Luka Garza,122,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,FanDuel,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Luka Garza,-162,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Neemias Queta,-121,7.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Neemias Queta,-109,7.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Jaylen Brown,114,6.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Jaylen Brown,-151,6.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Peyton Watson,-117,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Peyton Watson,-112,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Aaron Gordon,-156,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Aaron Gordon,118,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Derrick White,-140,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Derrick White,106,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Jamal Murray,-139,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Jamal Murray,105,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Payton Pritchard,110,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Payton Pritchard,-145,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Christian Braun,-127,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Christian Braun,-104,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Sam Hauser,119,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Sam Hauser,-157,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Anfernee Simons,-105,2.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,DraftKings,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Anfernee Simons,-125,2.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Jaylen Brown,115,6.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Jaylen Brown,-149,6.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Payton Pritchard,109,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Payton Pritchard,-141,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Jamal Murray,-135,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Jamal Murray,104,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Aaron Gordon,-156,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Aaron Gordon,120,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Derrick White,-145,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Derrick White,112,4.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Sam Hauser,117,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Sam Hauser,-152,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Neemias Queta,-116,7.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Neemias Queta,-111,7.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Peyton Watson,-119,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Peyton Watson,-109,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Christian Braun,-119,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Christian Braun,-109,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,DaRon Holmes II,-114,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,DaRon Holmes II,-114,3.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Anfernee Simons,-109,2.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Anfernee Simons,-119,2.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Luka Garza,124,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Luka Garza,-161,5.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Over,Tim Hardaway Jr,118,2.5
+36b52127c8a50addc14237a1102c9dcc,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Boston Celtics,Denver Nuggets,player_rebounds,Under,Tim Hardaway Jr,-154,2.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Kon Knueppel,-162,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Kon Knueppel,122,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Scottie Barnes,-138,8.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Scottie Barnes,104,8.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Miles Bridges,-122,6.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Miles Bridges,-108,6.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Brandon Ingram,-148,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Brandon Ingram,112,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,R.J. Barrett,-138,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,R.J. Barrett,104,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Collin Murray-Boyles,-114,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Collin Murray-Boyles,-114,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Moussa Diabate,-118,10.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Moussa Diabate,-112,10.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Brandon Miller,-106,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Brandon Miller,-125,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Immanuel Quickley,-136,3.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Immanuel Quickley,102,3.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,LaMelo Ball,-152,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,LaMelo Ball,114,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Sandro Mamukelashvili,114,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,FanDuel,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Sandro Mamukelashvili,-152,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Sandro Mamukelashvili,115,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Sandro Mamukelashvili,-149,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Brandon Miller,-102,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Brandon Miller,-127,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Collin Murray-Boyles,-114,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Collin Murray-Boyles,-114,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Miles Bridges,-116,6.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Miles Bridges,-111,6.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,LaMelo Ball,-139,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,LaMelo Ball,107,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Scottie Barnes,-123,8.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Scottie Barnes,-104,8.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Immanuel Quickley,-130,3.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Immanuel Quickley,100,3.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,R.J. Barrett,-132,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,R.J. Barrett,102,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Kon Knueppel,-152,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Kon Knueppel,117,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Brandon Ingram,-141,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Brandon Ingram,108,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Moussa Diabate,-108,10.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Moussa Diabate,-120,10.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Moussa Diabate,-103,10.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Moussa Diabate,-128,10.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Scottie Barnes,-126,8.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Scottie Barnes,-105,8.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Miles Bridges,-115,6.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Miles Bridges,-114,6.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Brandon Ingram,-139,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Brandon Ingram,105,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Collin Murray-Boyles,-120,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Collin Murray-Boyles,-109,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Sandro Mamukelashvili,111,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Sandro Mamukelashvili,-147,5.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Kon Knueppel,-146,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Kon Knueppel,111,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,LaMelo Ball,-140,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,LaMelo Ball,107,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,R.J. Barrett,-134,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,R.J. Barrett,101,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Brandon Miller,-106,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Brandon Miller,-124,4.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Over,Immanuel Quickley,-135,3.5
+f8ad4770b141e2d532d2e6f7d251037d,1/7/2026,FALSE,DraftKings,1/6/2026,Charlotte Hornets,Toronto Raptors,player_rebounds,Under,Immanuel Quickley,103,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Duncan Robinson,-136,2.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Duncan Robinson,102,2.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Nikola Vucevic,-102,10.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Nikola Vucevic,-130,10.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Isaac Okoro,110,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Isaac Okoro,-146,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Kevin Huerter,-128,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Kevin Huerter,-104,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Matas Buzelis,-106,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Matas Buzelis,-125,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Cade Cunningham,102,6.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Cade Cunningham,-136,6.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Ausar Thompson,-130,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Ausar Thompson,-102,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Isaiah Stewart II,-122,7.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Isaiah Stewart II,-108,7.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Paul Reed Jr,104,8.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Paul Reed Jr,-138,8.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Tre Jones,116,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,FanDuel,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Tre Jones,-154,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Isaiah Stewart II,-115,7.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Isaiah Stewart II,-112,7.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Nikola Vucevic,103,10.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Nikola Vucevic,-133,10.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Ausar Thompson,-130,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Ausar Thompson,101,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Matas Buzelis,104,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Matas Buzelis,-135,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Cade Cunningham,113,6.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Cade Cunningham,-147,6.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Paul Reed Jr,102,8.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Paul Reed Jr,-132,8.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Isaac Okoro,113,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Isaac Okoro,-147,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Kevin Huerter,-120,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Kevin Huerter,-108,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Tre Jones,122,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Tre Jones,-159,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Duncan Robinson,-123,2.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Duncan Robinson,-104,2.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Nikola Vucevic,100,10.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Nikola Vucevic,-132,10.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Paul Reed Jr,-110,8.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Paul Reed Jr,-120,8.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Isaiah Stewart II,-111,7.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Isaiah Stewart II,-118,7.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Cade Cunningham,113,6.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Cade Cunningham,-149,6.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Ausar Thompson,-146,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Ausar Thompson,110,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Matas Buzelis,105,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Matas Buzelis,-138,5.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Kevin Huerter,-126,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Kevin Huerter,-105,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Isaac Okoro,107,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Isaac Okoro,-141,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Tre Jones,119,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Tre Jones,-158,3.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Over,Duncan Robinson,-128,2.5
+cfe3e784c32267b363c8ff9d65739250,1/7/2026,FALSE,DraftKings,1/6/2026,Detroit Pistons,Chicago Bulls,player_rebounds,Under,Duncan Robinson,-103,2.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Justin Champagnie,-114,6.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Justin Champagnie,-114,6.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Tyrese Maxey,116,4.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Tyrese Maxey,-158,4.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Alex Sarr,-130,7.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Alex Sarr,-102,7.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Marvin Bagley III,-125,4.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Marvin Bagley III,-106,4.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Bilal Coulibaly,102,5.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Bilal Coulibaly,-136,5.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Carlton Carrington,134,4.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Carlton Carrington,-180,4.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Tre Johnson,-180,2.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Tre Johnson,134,2.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Paul George,124,6.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Paul George,-166,6.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Joel Embiid,-148,7.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Joel Embiid,112,7.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,C.J. McCollum,-114,3.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,C.J. McCollum,-114,3.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,VJ Edgecombe,-125,5.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,VJ Edgecombe,-106,5.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Over,Quentin Grimes,122,4.5
+f119a48d422224c874e14f937ce65114,1/7/2026,FALSE,FanDuel,1/6/2026,Philadelphia 76ers,Washington Wizards,player_rebounds,Under,Quentin Grimes,-162,4.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Day'Ron Sharpe,124,6.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Day'Ron Sharpe,-166,6.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Terance Mann,-182,2.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Terance Mann,136,2.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Nicolas Claxton,-154,7.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Nicolas Claxton,116,7.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Egor Demin,-104,3.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Egor Demin,-128,3.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Cam Thomas,158,2.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Cam Thomas,-215,2.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Goga Bitadze,-162,4.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Goga Bitadze,122,4.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Anthony Black,118,4.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Anthony Black,-158,4.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Danny Wolf,128,4.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Danny Wolf,-172,4.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Noah Clowney,-158,3.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Noah Clowney,118,3.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Desmond Bane,-138,4.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Desmond Bane,104,4.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Michael Porter Jr,-108,7.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Michael Porter Jr,-122,7.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Paolo Banchero,-118,8.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Paolo Banchero,-112,8.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Wendell Carter Jr,-120,7.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Wendell Carter Jr,-110,7.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Over,Tristan da Silva,-158,3.5
+ed3a6788cde6463fc37b7d0cf67784aa,1/7/2026,FALSE,FanDuel,1/6/2026,Brooklyn Nets,Orlando Magic,player_rebounds,Under,Tristan da Silva,118,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Karl-Anthony Towns,102,11.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Karl-Anthony Towns,-136,11.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,OG Anunoby,-106,5.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,OG Anunoby,-125,5.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Kris Dunn,128,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Kris Dunn,-172,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Ivica Zubac,-114,10.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Ivica Zubac,-114,10.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Jalen Brunson,100,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Jalen Brunson,-132,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,James Harden,-172,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,James Harden,128,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,John Collins,-162,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,John Collins,122,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Mikal Bridges,114,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Mikal Bridges,-148,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Kawhi Leonard,-106,6.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Kawhi Leonard,-125,6.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Mitchell Robinson,-104,8.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,FanDuel,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Mitchell Robinson,-128,8.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Karl-Anthony Towns,-119,11.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Karl-Anthony Towns,-111,11.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Ivica Zubac,100,10.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Ivica Zubac,-131,10.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Mitchell Robinson,-146,7.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Mitchell Robinson,111,7.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Kawhi Leonard,105,6.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Kawhi Leonard,-139,6.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,OG Anunoby,-120,5.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,OG Anunoby,-110,5.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,John Collins,-137,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,John Collins,104,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Mikal Bridges,112,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Mikal Bridges,-148,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,James Harden,118,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,James Harden,-156,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Jalen Brunson,101,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Jalen Brunson,-133,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Kris Dunn,127,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Kris Dunn,-168,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Miles McBride,-174,2.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,DraftKings,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Miles McBride,131,2.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Ivica Zubac,-106,10.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Ivica Zubac,-122,10.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Mitchell Robinson,-145,7.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Mitchell Robinson,111,7.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Kawhi Leonard,104,6.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Kawhi Leonard,-135,6.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Miles McBride,-172,2.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Miles McBride,131,2.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,OG Anunoby,-108,5.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,OG Anunoby,-120,5.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,James Harden,126,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,James Harden,-164,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Jalen Brunson,103,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Jalen Brunson,-133,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Mikal Bridges,115,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Mikal Bridges,-149,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Kris Dunn,128,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Kris Dunn,-167,3.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,Karl-Anthony Towns,-103,11.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,Karl-Anthony Towns,-125,11.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Over,John Collins,-147,4.5
+af584a2fac77f667170eb5a980df2077,1/7/2026,FALSE,BetOnline.ag,1/6/2026,New York Knicks,Los Angeles Clippers,player_rebounds,Under,John Collins,113,4.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Over,Devin Booker,-120,3.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Under,Devin Booker,-110,3.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Over,Dillon Brooks,100,3.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Under,Dillon Brooks,-132,3.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Over,Mark Williams,116,8.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Under,Mark Williams,-154,8.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Over,Jaren Jackson Jr,100,6.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Under,Jaren Jackson Jr,-132,6.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Over,Ja Morant,-174,2.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Under,Ja Morant,130,2.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Over,Collin Gillespie,100,3.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Under,Collin Gillespie,-132,3.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Over,Grayson Allen,116,2.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Under,Grayson Allen,-154,2.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Over,Royce O'Neale,-146,4.5
+8c0b9fa443ac208f47c09fd53ee59a74,1/7/2026,FALSE,FanDuel,1/6/2026,Memphis Grizzlies,Phoenix Suns,player_rebounds,Under,Royce O'Neale,110,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Shai Gilgeous-Alexander,114,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Shai Gilgeous-Alexander,-152,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Cason Wallace,-182,2.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Cason Wallace,134,2.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Keyonte George,128,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Keyonte George,-172,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Brice Sensabaugh,-120,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Brice Sensabaugh,-110,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Ace Bailey,100,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Ace Bailey,-132,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Ajay Mitchell,100,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Ajay Mitchell,-132,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Luguentz Dort,110,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Luguentz Dort,-146,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Chet Holmgren,-122,8.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Chet Holmgren,-108,8.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Jalen Williams,102,5.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Jalen Williams,-136,5.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Jusuf Nurkic,-144,9.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Jusuf Nurkic,108,9.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Lauri Markkanen,112,6.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,FanDuel,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Lauri Markkanen,-148,6.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Luguentz Dort,113,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Luguentz Dort,-147,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Shai Gilgeous-Alexander,113,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Shai Gilgeous-Alexander,-147,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Jalen Williams,102,5.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Jalen Williams,-132,5.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Ajay Mitchell,100,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Ajay Mitchell,-130,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Cason Wallace,-169,2.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Cason Wallace,129,2.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Chet Holmgren,-122,8.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Chet Holmgren,-106,8.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Brice Sensabaugh,-114,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Brice Sensabaugh,-114,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Ace Bailey,107,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Ace Bailey,-139,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Lauri Markkanen,115,6.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Lauri Markkanen,-149,6.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Keyonte George,128,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Keyonte George,-167,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Jusuf Nurkic,-132,9.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Jusuf Nurkic,102,9.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Jusuf Nurkic,-126,9.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Jusuf Nurkic,-104,9.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Chet Holmgren,-130,8.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Chet Holmgren,-101,8.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Lauri Markkanen,115,6.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Lauri Markkanen,-152,6.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Jalen Williams,-105,5.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Jalen Williams,-125,5.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Shai Gilgeous-Alexander,104,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Shai Gilgeous-Alexander,-136,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Keyonte George,121,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Keyonte George,-159,4.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Brice Sensabaugh,-114,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Brice Sensabaugh,-115,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Ajay Mitchell,-109,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Ajay Mitchell,-121,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Ace Bailey,106,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Ace Bailey,-140,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Luguentz Dort,109,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Luguentz Dort,-144,3.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Over,Cason Wallace,-162,2.5
+a9ce9825514e918f225ca7272862c15f,1/7/2026,FALSE,DraftKings,1/6/2026,Oklahoma City Thunder,Utah Jazz,player_rebounds,Under,Cason Wallace,123,2.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Victor Wembanyama,-114,8.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Victor Wembanyama,-114,8.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Deandre Ayton,-146,8.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Deandre Ayton,110,8.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Luke Kornet,100,6.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Luke Kornet,-132,6.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,LeBron James,124,6.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,LeBron James,-166,6.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Marcus Smart,134,3.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Marcus Smart,-180,3.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Jake LaRavia,122,5.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Jake LaRavia,-162,5.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Julian Champagnie,-138,5.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Julian Champagnie,104,5.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,De'Aaron Fox,128,4.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,De'Aaron Fox,-172,4.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Dylan Harper,-174,2.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Dylan Harper,128,2.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Keldon Johnson,-106,5.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Keldon Johnson,-125,5.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Stephon Castle,-136,4.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Stephon Castle,102,4.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Luka Doncic,-122,7.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Luka Doncic,-108,7.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Harrison Barnes,-162,2.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Harrison Barnes,122,2.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Over,Jarred Vanderbilt,-154,5.5
+28d5994c5329be5051cacad97e14561b,1/7/2026,FALSE,FanDuel,1/6/2026,San Antonio Spurs,Los Angeles Lakers,player_rebounds,Under,Jarred Vanderbilt,116,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Myles Turner,-152,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Myles Turner,114,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Draymond Green,-110,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Draymond Green,-118,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,A.J. Green,110,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,A.J. Green,-146,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Stephen Curry,104,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Stephen Curry,-138,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Bobby Portis,-154,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Bobby Portis,116,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Ryan Rollins,108,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Ryan Rollins,-144,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Jimmy Butler,102,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Jimmy Butler,-136,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,De'Anthony Melton,-174,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,De'Anthony Melton,130,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Kevin Porter Jr.,-158,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Kevin Porter Jr.,118,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Quinten Post,100,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Quinten Post,-132,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Moses Moody,-148,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Moses Moody,112,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Al Horford,-172,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Al Horford,128,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Brandin Podziemski,-172,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Brandin Podziemski,128,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Kyle Kuzma,128,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Kyle Kuzma,-172,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Giannis Antetokounmpo,-144,10.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,FanDuel,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Giannis Antetokounmpo,108,10.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Giannis Antetokounmpo,-139,10.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Giannis Antetokounmpo,106,10.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Draymond Green,-139,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Draymond Green,105,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Bobby Portis,-133,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Bobby Portis,101,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Jimmy Butler,111,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Jimmy Butler,-147,5.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Kevin Porter Jr.,-147,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Kevin Porter Jr.,111,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Myles Turner,-144,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Myles Turner,109,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Brandin Podziemski,115,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Brandin Podziemski,-152,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Ryan Rollins,120,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Ryan Rollins,-158,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Kyle Kuzma,125,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Kyle Kuzma,-165,4.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Al Horford,-158,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Al Horford,120,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Quinten Post,-122,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Quinten Post,-108,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Stephen Curry,-115,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Stephen Curry,-114,3.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,Moses Moody,-158,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,Moses Moody,120,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,De'Anthony Melton,-155,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,De'Anthony Melton,117,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Over,A.J. Green,109,2.5
+fce1843288309a53e0631830360df7de,1/7/2026,FALSE,DraftKings,1/6/2026,Golden State Warriors,Milwaukee Bucks,player_rebounds,Under,A.J. Green,-144,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Shaedon Sharpe,-152,3.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Shaedon Sharpe,114,3.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Toumani Camara,-114,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Toumani Camara,-114,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Steven Adams,-136,8.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Steven Adams,102,8.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Amen Thompson,110,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Amen Thompson,-146,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Clint Capela,110,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Clint Capela,-146,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Reed Sheppard,110,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Reed Sheppard,-146,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Tari Eason,104,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Tari Eason,-138,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Robert Williams,-106,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Robert Williams,-125,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Jabari Smith Jr,-112,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Jabari Smith Jr,-118,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Deni Avdija,110,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Deni Avdija,-146,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Kevin Durant,-125,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Kevin Durant,-106,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Donovan Clingan,-146,10.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,FanDuel,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Donovan Clingan,110,10.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Shaedon Sharpe,-132,3.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Shaedon Sharpe,102,3.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Clint Capela,107,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Clint Capela,-139,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Jabari Smith Jr,-106,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Jabari Smith Jr,-122,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Tari Eason,109,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Tari Eason,-141,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Amen Thompson,112,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Amen Thompson,-145,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Rayan Rupert,102,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Rayan Rupert,-132,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Toumani Camara,-102,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Toumani Camara,-127,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Steven Adams,-123,8.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Steven Adams,-104,8.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Reed Sheppard,112,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Reed Sheppard,-145,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Robert Williams,-102,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Robert Williams,-127,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Kevin Durant,-125,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Kevin Durant,-103,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Deni Avdija,118,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Deni Avdija,-154,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Donovan Clingan,-135,10.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,BetOnline.ag,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Donovan Clingan,105,10.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Donovan Clingan,-133,10.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Donovan Clingan,101,10.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Steven Adams,-126,8.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Steven Adams,-104,8.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Amen Thompson,112,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Amen Thompson,-148,7.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Deni Avdija,-125,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Deni Avdija,-106,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Jabari Smith Jr,-107,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Jabari Smith Jr,-123,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Tari Eason,108,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Tari Eason,-143,6.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Robert Williams,-102,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Robert Williams,-129,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Clint Capela,-101,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Clint Capela,-130,5.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Kevin Durant,-132,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Kevin Durant,101,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Toumani Camara,106,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Toumani Camara,-139,4.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Shaedon Sharpe,-119,3.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Shaedon Sharpe,-110,3.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Rayan Rupert,-104,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Rayan Rupert,-127,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Over,Reed Sheppard,105,2.5
+e3da2300e35d7546636c3f472586de79,1/7/2026,FALSE,DraftKings,1/6/2026,Portland Trail Blazers,Houston Rockets,player_rebounds,Under,Reed Sheppard,-138,2.5
