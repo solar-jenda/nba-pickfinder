@@ -26,7 +26,7 @@ export default function NavBar() {
             return (
               <Link
                 key={t.href}
-                href={t.href}
+                href={(String(t.href).startsWith("/") ? t.href : "/" + String(t.href))}
                 className={[
                   "rounded-full px-3 py-1.5 text-sm transition",
                   active
